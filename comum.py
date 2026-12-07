@@ -21,7 +21,7 @@ from bs4 import BeautifulSoup
 # Configuração (tudo por variável de ambiente, para facilitar a migração)
 # ---------------------------------------------------------------------
 MODELO_LEITURA = os.environ.get("MODELO_LEITURA", "claude-haiku-4-5")
-MODELO_BUSCA = os.environ.get("MODELO_BUSCA", "claude-sonnet-4-5")
+MODELO_BUSCA = os.environ.get("MODELO_BUSCA", "claude-sonnet-5-5")
 MODELO_QUALIFICACAO = os.environ.get("MODELO_QUALIFICACAO", "claude-haiku-4-5")
 MAX_LEITURAS = int(os.environ.get("MAX_LEITURAS", "25"))        # editais lidos por execução
 MAX_CARACTERES_TRECHOS = int(os.environ.get("MAX_CARACTERES_TRECHOS", "6000"))
